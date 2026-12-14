@@ -12,22 +12,7 @@ def dusty_shed_helper(data):
     with open(data, mode='r', encoding='utf-8') as file:
 
         numbers = [int(line.strip()) for line in file if line.strip()]  
-    return compute_frequency(numbers)
-
-
-def compute_frequency(numbers):
-    ''' 
-    Find the count of each item
-    '''
-
-    freq = {} 
-
-    for item in numbers:
-        if item not in freq: 
-            freq[item] = 1
-        else:
-            freq[item] += 1
-    return three_largest(freq)
+    return three_largest(numbers)
 
 
 def three_largest(numberCount):
